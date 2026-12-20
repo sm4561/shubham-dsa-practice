@@ -85,4 +85,4 @@ Output: [1]
 
 ## Solution
 
-See `Solution.java` for the Java implementation (LeetCode submission version, without main class).
+See [`Solution.java`](Solution.java) for the Java implementation (LeetCode submission version, without main class).
