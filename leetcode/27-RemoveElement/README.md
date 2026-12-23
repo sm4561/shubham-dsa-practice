@@ -81,4 +81,4 @@ Explanation: Your function should return k = 5, with the first five elements con
 
 ## Solution
 
-See `Solution.java` Click here to view Solution.java for the Java implementation (LeetCode submission version, without main class).
+[Solution.java](./Solution.java)
